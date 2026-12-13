@@ -33,7 +33,7 @@ Lixo acumulado, entulho em terreno baldio, queimadas: o E - Waste Control reúne
 Para garantir que o arquivo não foi alterado, compare o código SHA-256 da versão:
 
 ```
-SHA-256 da v1.1: COLE_AQUI_O_CODIGO_NOVO
+SHA-256 da v1.1: sha256:0834e623540a770c256557fb97bfd10df86c871b8c264178b6e63947f67ec32b
 ```
 
 **No Windows (computador):**
